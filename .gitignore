@@ -1,0 +1,4 @@
+virenv/
+--pycache--/
+*.pvc
+.env
